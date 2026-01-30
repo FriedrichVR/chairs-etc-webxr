@@ -2,8 +2,8 @@
 	"name": "chairs-etc",
 	"private": true,
 	"scripts": {
-		"build": "npx webpack",
-		"serve": "npx webpack serve",
+		"build": "node ./node_modules/webpack/bin/webpack.js",
+		"serve": "node ./node_modules/webpack-dev-server/bin/webpack-dev-server.js",
 		"lint": "eslint ./src",
 		"format": "prettier --write 'src/**/*.js'"
 	},
